@@ -50,7 +50,7 @@ Regelmäßige Fensterreinigung schützt nicht nur die Lebensdauer Ihrer Fenster,
 
 Gerne erstellen wir Ihnen ein unverbindliches Angebot für die **Fensterreinigung München**. Ganz gleich, ob Sie einen Termin für eine einmalige Reinigung wünschen oder regelmäßige Reinigungsintervalle bevorzugen – bei uns sind Sie in den besten Händen. Besuchen Sie unsere Website und lassen Sie sich von unseren professionellen Fensterputzern überzeugen.
 
-[Jetzt Fensterreinigung in München anfragen!](https://www.fensterreinigung-muenchen.9aa.de)
+Jetzt [Fensterreinigung München](https://www.fensterreinigung-muenchen.9aa.de) anfragen!
 
 ---
 
