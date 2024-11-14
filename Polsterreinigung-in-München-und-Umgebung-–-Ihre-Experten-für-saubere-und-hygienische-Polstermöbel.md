@@ -1,6 +1,6 @@
 Willkommen auf unserer GitHub-Seite! Mein Name ist Konstantin, und ich freue mich, Ihnen unseren professionellen Polsterreinigungsservice für München und das Umland von 80 Kilometern vorzustellen. Mit umfassender Erfahrung und einem tiefen Verständnis für die Pflege und Reinigung verschiedenster Polstermöbel bieten wir Ihnen maßgeschneiderte Lösungen für strahlende und hygienische Ergebnisse. Unsere umweltfreundlichen und schonenden Reinigungsverfahren garantieren eine langanhaltende Frische für Ihre Polster – ob zu Hause, im Büro, im Restaurant oder im Auto.
 
-Unsere Leistungen im Überblick:
+### Unsere Leistungen im Überblick:
 1. # Polsterreinigung München
 Unsere Polsterreinigung in München bietet Ihnen eine gründliche, professionelle Reinigung für Ihre Wohn- und Geschäftspolster. Mit unserem Service erzielen Sie sichtbare Resultate – Flecken, Gerüche und Schmutz verschwinden. Wir verwenden ausschließlich hochwertige, schonende Reinigungsmittel, die Ihren Polstern neuen Glanz verleihen und die Fasern pflegen. [Polsterreinigung München](https://www.polsterreinigung-muenchen.de/)
 
